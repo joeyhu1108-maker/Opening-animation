@@ -1,0 +1,18 @@
+{
+  "text": "Flow in Life",
+  "eyebrow": "FLOW IN LIFE",
+  "tagline": "Design your life as a living system.",
+  "meta": "2026",
+  "duration": 6000,
+  "maxParticles": 11800,
+  "textWidth": 0.72,
+  "colors": {
+    "background": "#050507",
+    "primary": [238, 244, 255],
+    "accentA": [148, 104, 255],
+    "accentB": [88, 255, 178],
+    "textA": "#f4f6ff",
+    "textB": "#e7dcff",
+    "textC": "#b6ffd9"
+  }
+}

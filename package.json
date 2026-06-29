@@ -1,0 +1,24 @@
+{
+  "name": "opening-animation",
+  "version": "0.1.0",
+  "description": "Open-source canvas motion system for custom app opening animations.",
+  "private": false,
+  "license": "MIT",
+  "author": "Huzhuoyi",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/joeyhu1108-maker/Opening-animation.git"
+  },
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "check": "node --check src/opening-animation.js"
+  },
+  "keywords": [
+    "opening-animation",
+    "splash-screen",
+    "canvas",
+    "particles",
+    "motion-design",
+    "brand-motion"
+  ]
+}

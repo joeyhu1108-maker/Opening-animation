@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your App Opening Animation</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: #050507;
+      font-family: "Avenir Next", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+    }
+    .stage {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      background: #050507;
+    }
+    canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <main class="stage" aria-label="Custom app opening animation">
+    <canvas id="opening" title="Click to replay"></canvas>
+  </main>
+  <script src="../../src/opening-animation.js"></script>
+  <script>
+    OpeningAnimation.createOpeningAnimation({
+      canvas: document.getElementById("opening"),
+
+      // Change these four lines first.
+      text: "Your App",
+      eyebrow: "YOUR APP",
+      tagline: "A short opening motion for your product.",
+      meta: "v1",
+
+      // App opening: 2400-3200ms. Website/PPT cover: 5000-6500ms.
+      duration: 5200,
+
+      // Change colors to match your brand.
+      colors: {
+        background: "#050507",
+        primary: [238, 244, 255],
+        accentA: [124, 92, 255],
+        accentB: [73, 232, 180],
+        textA: "#f4f6ff",
+        textB: "#dfd6ff",
+        textC: "#bcffdf"
+      }
+    });
+  </script>
+</body>
+</html>
